@@ -1,0 +1,29 @@
+{
+  "calls": [
+    {
+      "id": "call-001",
+      "caller_number": "+6281299988877",
+      "transcript": "Halo Pak, saya dari kurir JNE. Paket Anda tertahan di gudang. Tolong instal file resi_paket.apk yang saya kirim di WhatsApp lalu sebutkan kode OTP 6 digit untuk verifikasi sekarang juga."
+    },
+    {
+      "id": "call-002",
+      "caller_number": "+622150998811",
+      "transcript": "Selamat siang Bapak/Ibu, ini penawaran khusus kartu kredit bebas iuran tahunan dengan limit hingga Rp 50 juta dan cicilan 0% untuk promo bulan ini. Hanya butuh 2 menit, apakah Bapak/Ibu berminat?"
+    },
+    {
+      "id": "call-003",
+      "caller_number": "+6281122334455",
+      "transcript": "Siang Mbak, saya mau komplain untuk pesanan #INV-2026-4412. Barang baru sampai hari ini tapi layarnya retak dan tidak berfungsi. Saya minta refund Rp 1.250.000 secepatnya ya."
+    },
+    {
+      "id": "call-004",
+      "caller_number": "+6281377889900",
+      "transcript": "Halo Kak, saya mau pesan layanan cuci AC untuk 3 unit di rumah daerah Kemang. Bisa booking jadwal teknisi untuk besok jam 10 pagi? Harga berapa ya totalnya?"
+    },
+    {
+      "id": "call-005",
+      "caller_number": "+6281700011223",
+      "transcript": "Halo tolong cepat, kondisi darurat! Kartu ATM BCA saya baru hilang dan saldo saya terkuras Rp 8.500.000 barusan. Tolong segera blokir rekening dan kirim bantuan sekarang!"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indonesian-ai-voice-call-gateway"
+version = "0.1.0"
+description = "Indonesian AI Voice-Agent & Call Summary Gateway for Bahasa Indonesia call screening, intent routing, and WhatsApp-ready follow-up summaries."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Muhammad Naza Firmansyah" }
+]
+keywords = [
+  "voice-agent",
+  "call-screening",
+  "indonesia",
+  "bahasa-indonesia",
+  "nlp",
+  "anti-scam",
+  "fastapi",
+  "nextjs"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Communications :: Telephony",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.optional-dependencies]
+fastapi = [
+  "fastapi>=0.110.0",
+  "uvicorn>=0.29.0",
+]
+
+[project.scripts]
+voice-gateway = "voice_gateway.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["voice_gateway*"]
