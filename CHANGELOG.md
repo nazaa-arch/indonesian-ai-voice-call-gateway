@@ -2,6 +2,11 @@
 
 All notable changes to `indonesian-ai-voice-call-gateway` will be documented in this file.
 
+## [1.0.0] - 2026-12-27 (`update`)
+
+### Stable Release
+- Promoted to stable `v1.0.0` release.
+
 ## [0.1.0] - 2026-12-19
 
 ### Added

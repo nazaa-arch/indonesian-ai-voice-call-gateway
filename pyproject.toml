@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "indonesian-ai-voice-call-gateway"
-version = "0.1.0"
+version = "1.0.0"
 description = "Indonesian AI Voice-Agent & Call Summary Gateway for Bahasa Indonesia call screening, intent routing, and WhatsApp-ready follow-up summaries."
 readme = "README.md"
 license = { text = "MIT" }
